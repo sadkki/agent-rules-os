@@ -1,0 +1,17 @@
+{
+  "job_conclusion": "success",
+  "required": [
+    "lint",
+    "unit_tests"
+  ],
+  "checks": [
+    {
+      "name": "lint",
+      "exit_code": 0
+    },
+    {
+      "name": "unit_tests",
+      "exit_code": 1
+    }
+  ]
+}
